@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "created": "2026-11-28T15:09:15.316834",
-    "last_updated": "2026-11-28T15:09:15.316839",
+    "created": "2026-11-29T15:09:16.055453",
+    "last_updated": "2026-11-29T15:09:16.055456",
     "latest_version": "3.7",
     "latest_patch": "3.7.4",
     "total_versions": 12,
@@ -30,7 +30,7 @@
       "latest_patch": "2.6.10",
       "total_bugs": 343,
       "total_patches": 11,
-      "last_scraped": "2026-11-28T15:05:39.247772",
+      "last_scraped": "2026-11-29T15:07:13.026262",
       "patches": [
         {
           "version": "2.6.10",
@@ -1817,12 +1817,12 @@
     },
     "2.7": {
       "release_notes_url": "https://pro.arcgis.com/en/pro-app/2.7/get-started/release-notes.htm",
-      "pdf_url": "https://www.esri.com/content/dam/esrisites/en-us/media/products/arcgis-pro-issues-addressed/arcgis-pro-2-7-issues-addressed.pdf",
+      "pdf_url": "https://links.esri.com/arcgis-pro-issues-addressed-27x",
       "pdf_size": 588675,
       "latest_patch": "2.7.7",
       "total_bugs": 410,
       "total_patches": 8,
-      "last_scraped": "2026-11-28T15:05:52.707157",
+      "last_scraped": "2026-11-29T15:07:20.603525",
       "patches": [
         {
           "version": "2.7.7",
@@ -3931,7 +3931,7 @@
       "latest_patch": "2.8.8",
       "total_bugs": 387,
       "total_patches": 9,
-      "last_scraped": "2026-11-28T15:06:05.609994",
+      "last_scraped": "2026-11-29T15:07:27.659256",
       "patches": [
         {
           "version": "2.8.8",
@@ -5931,7 +5931,7 @@
       "latest_patch": "2.9.14",
       "total_bugs": 623,
       "total_patches": 15,
-      "last_scraped": "2026-11-28T15:06:26.312739",
+      "last_scraped": "2026-11-29T15:07:39.500843",
       "patches": [
         {
           "version": "2.9.14",
@@ -9147,7 +9147,7 @@
       "latest_patch": "3.0.6",
       "total_bugs": 555,
       "total_patches": 7,
-      "last_scraped": "2026-11-28T15:06:43.162813",
+      "last_scraped": "2026-11-29T15:07:49.288080",
       "patches": [
         {
           "version": "3.0.6",
@@ -11975,7 +11975,7 @@
       "latest_patch": "3.1.8",
       "total_bugs": 752,
       "total_patches": 9,
-      "last_scraped": "2026-11-28T15:07:08.713377",
+      "last_scraped": "2026-11-29T15:08:03.599071",
       "patches": [
         {
           "version": "3.1.8",
@@ -15800,7 +15800,7 @@
       "latest_patch": "3.2.5",
       "total_bugs": 818,
       "total_patches": 6,
-      "last_scraped": "2026-11-28T15:07:37.345350",
+      "last_scraped": "2026-11-29T15:08:19.700442",
       "patches": [
         {
           "version": "3.2.5",
@@ -19937,7 +19937,7 @@
       "latest_patch": "3.3.8",
       "total_bugs": 647,
       "total_patches": 9,
-      "last_scraped": "2026-11-28T15:07:58.610117",
+      "last_scraped": "2026-11-29T15:08:31.852138",
       "patches": [
         {
           "version": "3.3.8",
@@ -23232,12 +23232,12 @@
     },
     "3.4": {
       "release_notes_url": "https://pro.arcgis.com/en/pro-app/3.4/get-started/release-notes.htm",
-      "pdf_url": "https://www.esri.com/content/dam/esrisites/en-us/media/products/arcgis-pro-issues-addressed/arcgis-pro-3-4-issues-addressed.pdf",
+      "pdf_url": "https://links.esri.com/arcgis-pro-issues-addressed-34x",
       "pdf_size": 640305,
       "latest_patch": "3.4.6",
       "total_bugs": 532,
       "total_patches": 7,
-      "last_scraped": "2026-11-28T15:08:16.101602",
+      "last_scraped": "2026-11-29T15:08:42.029158",
       "patches": [
         {
           "version": "3.4.6",
@@ -25950,7 +25950,7 @@
       "latest_patch": "3.5.9",
       "total_bugs": 597,
       "total_patches": 10,
-      "last_scraped": "2026-11-28T15:08:36.802173",
+      "last_scraped": "2026-11-29T15:08:53.882496",
       "patches": [
         {
           "version": "3.5.9",
@@ -29006,7 +29006,7 @@
       "latest_patch": "3.6.5",
       "total_bugs": 614,
       "total_patches": 6,
-      "last_scraped": "2026-11-28T15:08:57.810949",
+      "last_scraped": "2026-11-29T15:09:06.036603",
       "patches": [
         {
           "version": "3.6.5",
@@ -32123,7 +32123,7 @@
       "latest_patch": "3.7.4",
       "total_bugs": 511,
       "total_patches": 4,
-      "last_scraped": "2026-11-28T15:09:15.316667",
+      "last_scraped": "2026-11-29T15:09:16.055306",
       "patches": [
         {
           "version": "3.7.4",
