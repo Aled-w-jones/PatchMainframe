@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "created": "2026-12-27T12:45:56.930192",
-    "last_updated": "2026-12-27T12:45:56.930194",
+    "created": "2026-12-28T15:42:13.609918",
+    "last_updated": "2026-12-28T15:42:13.609921",
     "latest_version": "3.8",
     "latest_patch": "3.8.0",
     "total_versions": 13,
@@ -31,7 +31,7 @@
       "latest_patch": "2.6.10",
       "total_bugs": 343,
       "total_patches": 11,
-      "last_scraped": "2026-12-27T12:43:01.462087",
+      "last_scraped": "2026-12-28T15:40:05.217167",
       "patches": [
         {
           "version": "2.6.10",
@@ -1823,7 +1823,7 @@
       "latest_patch": "2.7.7",
       "total_bugs": 410,
       "total_patches": 8,
-      "last_scraped": "2026-12-27T12:43:11.207653",
+      "last_scraped": "2026-12-28T15:40:12.725889",
       "patches": [
         {
           "version": "2.7.7",
@@ -3932,7 +3932,7 @@
       "latest_patch": "2.8.8",
       "total_bugs": 387,
       "total_patches": 9,
-      "last_scraped": "2026-12-27T12:43:21.152642",
+      "last_scraped": "2026-12-28T15:40:20.236210",
       "patches": [
         {
           "version": "2.8.8",
@@ -5932,7 +5932,7 @@
       "latest_patch": "2.9.14",
       "total_bugs": 623,
       "total_patches": 15,
-      "last_scraped": "2026-12-27T12:43:36.844248",
+      "last_scraped": "2026-12-28T15:40:31.465456",
       "patches": [
         {
           "version": "2.9.14",
@@ -9143,12 +9143,12 @@
     },
     "3.0": {
       "release_notes_url": "https://pro.arcgis.com/en/pro-app/3.0/get-started/release-notes.htm",
-      "pdf_url": "https://www.esri.com/content/dam/esrisites/en-us/media/products/arcgis-pro-issues-addressed/arcgis-pro-3-0-issues-addressed.pdf",
+      "pdf_url": "https://links.esri.com/arcgis-pro-issues-addressed-30x",
       "pdf_size": 680105,
       "latest_patch": "3.0.6",
       "total_bugs": 555,
       "total_patches": 7,
-      "last_scraped": "2026-12-27T12:43:49.986740",
+      "last_scraped": "2026-12-28T15:40:41.428278",
       "patches": [
         {
           "version": "3.0.6",
@@ -11976,7 +11976,7 @@
       "latest_patch": "3.1.8",
       "total_bugs": 752,
       "total_patches": 9,
-      "last_scraped": "2026-12-27T12:44:09.511874",
+      "last_scraped": "2026-12-28T15:40:55.529392",
       "patches": [
         {
           "version": "3.1.8",
@@ -15801,7 +15801,7 @@
       "latest_patch": "3.2.5",
       "total_bugs": 818,
       "total_patches": 6,
-      "last_scraped": "2026-12-27T12:44:31.300079",
+      "last_scraped": "2026-12-28T15:41:11.785248",
       "patches": [
         {
           "version": "3.2.5",
@@ -19938,7 +19938,7 @@
       "latest_patch": "3.3.8",
       "total_bugs": 647,
       "total_patches": 9,
-      "last_scraped": "2026-12-27T12:44:47.696633",
+      "last_scraped": "2026-12-28T15:41:23.555868",
       "patches": [
         {
           "version": "3.3.8",
@@ -23238,7 +23238,7 @@
       "latest_patch": "3.4.6",
       "total_bugs": 532,
       "total_patches": 7,
-      "last_scraped": "2026-12-27T12:45:01.238573",
+      "last_scraped": "2026-12-28T15:41:33.804726",
       "patches": [
         {
           "version": "3.4.6",
@@ -25951,7 +25951,7 @@
       "latest_patch": "3.5.9",
       "total_bugs": 597,
       "total_patches": 10,
-      "last_scraped": "2026-12-27T12:45:17.251587",
+      "last_scraped": "2026-12-28T15:41:45.723452",
       "patches": [
         {
           "version": "3.5.9",
@@ -29007,7 +29007,7 @@
       "latest_patch": "3.6.5",
       "total_bugs": 614,
       "total_patches": 6,
-      "last_scraped": "2026-12-27T12:45:33.763204",
+      "last_scraped": "2026-12-28T15:41:57.024953",
       "patches": [
         {
           "version": "3.6.5",
@@ -32124,7 +32124,7 @@
       "latest_patch": "3.7.4",
       "total_bugs": 511,
       "total_patches": 4,
-      "last_scraped": "2026-12-27T12:45:46.503120",
+      "last_scraped": "2026-12-28T15:42:06.040501",
       "patches": [
         {
           "version": "3.7.4",
@@ -34714,7 +34714,7 @@
       "latest_patch": "3.8.0",
       "total_bugs": 382,
       "total_patches": 1,
-      "last_scraped": "2026-12-27T12:45:56.930095",
+      "last_scraped": "2026-12-28T15:42:13.609811",
       "patches": [
         {
           "version": "3.8.0",
