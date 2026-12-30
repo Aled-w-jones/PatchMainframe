@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "created": "2026-12-29T14:40:27.398777",
-    "last_updated": "2026-12-29T14:40:27.398782",
+    "created": "2026-12-30T13:46:53.366031",
+    "last_updated": "2026-12-30T13:46:53.366034",
     "latest_version": "3.8",
     "latest_patch": "3.8.0",
     "total_versions": 13,
@@ -31,7 +31,7 @@
       "latest_patch": "2.6.10",
       "total_bugs": 343,
       "total_patches": 11,
-      "last_scraped": "2026-12-29T14:36:46.559976",
+      "last_scraped": "2026-12-30T13:43:12.976159",
       "patches": [
         {
           "version": "2.6.10",
@@ -1823,7 +1823,7 @@
       "latest_patch": "2.7.7",
       "total_bugs": 410,
       "total_patches": 8,
-      "last_scraped": "2026-12-29T14:36:58.811678",
+      "last_scraped": "2026-12-30T13:43:25.092148",
       "patches": [
         {
           "version": "2.7.7",
@@ -3932,7 +3932,7 @@
       "latest_patch": "2.8.8",
       "total_bugs": 387,
       "total_patches": 9,
-      "last_scraped": "2026-12-29T14:37:10.891067",
+      "last_scraped": "2026-12-30T13:43:37.100662",
       "patches": [
         {
           "version": "2.8.8",
@@ -5932,7 +5932,7 @@
       "latest_patch": "2.9.14",
       "total_bugs": 623,
       "total_patches": 15,
-      "last_scraped": "2026-12-29T14:37:31.495207",
+      "last_scraped": "2026-12-30T13:43:57.610407",
       "patches": [
         {
           "version": "2.9.14",
@@ -9148,7 +9148,7 @@
       "latest_patch": "3.0.6",
       "total_bugs": 555,
       "total_patches": 7,
-      "last_scraped": "2026-12-29T14:37:48.016573",
+      "last_scraped": "2026-12-30T13:44:13.941575",
       "patches": [
         {
           "version": "3.0.6",
@@ -11976,7 +11976,7 @@
       "latest_patch": "3.1.8",
       "total_bugs": 752,
       "total_patches": 9,
-      "last_scraped": "2026-12-29T14:38:11.939977",
+      "last_scraped": "2026-12-30T13:44:38.011398",
       "patches": [
         {
           "version": "3.1.8",
@@ -15801,7 +15801,7 @@
       "latest_patch": "3.2.5",
       "total_bugs": 818,
       "total_patches": 6,
-      "last_scraped": "2026-12-29T14:38:40.074948",
+      "last_scraped": "2026-12-30T13:45:06.513516",
       "patches": [
         {
           "version": "3.2.5",
@@ -19938,7 +19938,7 @@
       "latest_patch": "3.3.8",
       "total_bugs": 647,
       "total_patches": 9,
-      "last_scraped": "2026-12-29T14:39:00.354372",
+      "last_scraped": "2026-12-30T13:45:26.640889",
       "patches": [
         {
           "version": "3.3.8",
@@ -23238,7 +23238,7 @@
       "latest_patch": "3.4.6",
       "total_bugs": 532,
       "total_patches": 7,
-      "last_scraped": "2026-12-29T14:39:17.131240",
+      "last_scraped": "2026-12-30T13:45:43.599107",
       "patches": [
         {
           "version": "3.4.6",
@@ -25951,7 +25951,7 @@
       "latest_patch": "3.5.9",
       "total_bugs": 597,
       "total_patches": 10,
-      "last_scraped": "2026-12-29T14:39:37.811660",
+      "last_scraped": "2026-12-30T13:46:03.805933",
       "patches": [
         {
           "version": "3.5.9",
@@ -29007,7 +29007,7 @@
       "latest_patch": "3.6.5",
       "total_bugs": 614,
       "total_patches": 6,
-      "last_scraped": "2026-12-29T14:39:57.457437",
+      "last_scraped": "2026-12-30T13:46:23.415769",
       "patches": [
         {
           "version": "3.6.5",
@@ -32124,7 +32124,7 @@
       "latest_patch": "3.7.4",
       "total_bugs": 511,
       "total_patches": 4,
-      "last_scraped": "2026-12-29T14:40:13.553286",
+      "last_scraped": "2026-12-30T13:46:39.530432",
       "patches": [
         {
           "version": "3.7.4",
@@ -34714,7 +34714,7 @@
       "latest_patch": "3.8.0",
       "total_bugs": 382,
       "total_patches": 1,
-      "last_scraped": "2026-12-29T14:40:27.398626",
+      "last_scraped": "2026-12-30T13:46:53.365924",
       "patches": [
         {
           "version": "3.8.0",
